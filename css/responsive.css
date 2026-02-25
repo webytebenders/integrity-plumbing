@@ -1,0 +1,150 @@
+/* ============================================
+   INTEGRITY PLUMBING — Responsive Styles
+   Mobile-first: base styles are in style.css
+   ============================================ */
+
+/* --- Tablet (768px+) --- */
+@media (min-width: 768px) {
+    :root {
+        --header-height: 72px;
+    }
+
+    h1:not(.hero-title) { font-size: var(--text-5xl); }
+    h2 { font-size: var(--text-4xl); }
+
+    .container {
+        padding: 0 var(--space-xl);
+    }
+
+    .section-padding {
+        padding: var(--space-4xl) 0;
+    }
+
+    /* Header */
+    .phone-number { display: inline; }
+    .nav-cta { display: inline-flex; }
+
+    /* Hero */
+    .hero-title { font-size: clamp(2rem, 4vw, 3.2rem); }
+    .hero-badges { grid-template-columns: repeat(4, auto); gap: var(--space-xl); max-width: 700px; }
+
+    /* Services (homepage) */
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .all-services-list { grid-template-columns: 1fr 1fr; }
+    .services-footer { flex-direction: row; justify-content: center; }
+
+    /* Bento Grid — Tablet */
+    .services-bento {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .svc-card-featured {
+        grid-row: span 2;
+        min-height: 320px;
+    }
+    .svc-card-wide {
+        grid-column: span 1;
+    }
+    .svc-card-emergency-wide {
+        grid-column: span 2;
+    }
+
+    /* Services Page */
+    .svc-page-grid { grid-template-columns: repeat(2, 1fr); }
+    .svc-mini-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* Why Choose Us */
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* About Page */
+    .about-story-layout { grid-template-columns: 1.2fr 1fr; }
+    .about-stats-grid { grid-template-columns: repeat(4, 1fr); }
+    .values-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-why-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* Service Area */
+    .area-layout { flex-direction: row; align-items: center; }
+    .area-left { flex: 1 1 40%; }
+    .area-right { flex: 1 1 55%; }
+
+    /* Testimonials */
+    .carousel-track { gap: var(--space-lg); }
+
+    /* Contact */
+    .contact-layout { grid-template-columns: 1.5fr 1fr; }
+    .sub-service-chip { font-size: var(--text-sm); }
+
+    /* Find Us Platforms */
+    .find-us-grid { grid-template-columns: repeat(3, 1fr); }
+
+    /* Blog */
+    .blog-grid { grid-template-columns: repeat(2, 1fr); }
+    .service-type-grid { grid-template-columns: repeat(3, 1fr); }
+
+    /* Footer */
+    .footer-cta-inner { flex-direction: row; justify-content: space-between; text-align: left; }
+    .footer-grid { grid-template-columns: 1fr 1fr 1fr; }
+    .footer-bottom-inner { flex-direction: row; justify-content: space-between; }
+}
+
+/* --- Desktop (1024px+) --- */
+@media (min-width: 1024px) {
+    /* Header */
+    .nav-links { display: flex; }
+    .hamburger { display: none; }
+
+    /* Hero */
+    .hero-right { display: block; }
+    .hero-split { flex-direction: row; text-align: left; gap: 3rem; align-items: center; }
+    .hero-left { text-align: left; flex: 1 1 55%; }
+    .hero-right { flex: 0 1 420px; }
+    .hero-subtitle { margin-left: 0; margin-right: 0; }
+    .hero-trust { justify-content: flex-start; }
+
+    /* Services (homepage) */
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .all-services-list { grid-template-columns: 1fr 1fr 1fr; }
+
+    /* Bento Grid — Desktop */
+    .services-bento {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .svc-card-featured {
+        grid-row: span 2;
+        min-height: 380px;
+    }
+    .svc-card-wide {
+        grid-column: span 2;
+    }
+    .svc-card-emergency-wide {
+        grid-column: span 3;
+    }
+
+    /* Services Page */
+    .svc-page-grid { grid-template-columns: repeat(4, 1fr); }
+    .svc-mini-grid { grid-template-columns: repeat(3, 1fr); }
+
+    /* Why Choose Us */
+    .why-grid { grid-template-columns: repeat(3, 1fr); }
+
+    /* About Page */
+    .about-story-layout { grid-template-columns: 1.4fr 1fr; }
+    .values-grid { grid-template-columns: repeat(4, 1fr); }
+    .about-why-grid { grid-template-columns: repeat(3, 1fr); }
+
+    /* Blog */
+    .blog-grid { grid-template-columns: repeat(3, 1fr); }
+
+    /* Footer */
+    .footer-grid { grid-template-columns: 1.5fr 1fr 1fr 1.3fr; }
+}
+
+/* --- Large Desktop (1280px+) --- */
+@media (min-width: 1280px) {
+    .container {
+        padding: 0 var(--space-xl);
+    }
+
+    /* Services */
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .services-bento { grid-template-columns: repeat(3, 1fr); }
+}

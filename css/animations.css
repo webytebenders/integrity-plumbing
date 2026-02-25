@@ -1,0 +1,122 @@
+/* ============================================
+   INTEGRITY PLUMBING — Animations
+   Scroll animations & transitions
+   ============================================ */
+
+/* --- Keyframes --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* --- Scroll Animation Base --- */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger delays for grid items */
+.service-card.animate-on-scroll:nth-child(1) { transition-delay: 0s; }
+.service-card.animate-on-scroll:nth-child(2) { transition-delay: 0.1s; }
+.service-card.animate-on-scroll:nth-child(3) { transition-delay: 0.2s; }
+.service-card.animate-on-scroll:nth-child(4) { transition-delay: 0.3s; }
+.service-card.animate-on-scroll:nth-child(5) { transition-delay: 0.1s; }
+.service-card.animate-on-scroll:nth-child(6) { transition-delay: 0.2s; }
+.service-card.animate-on-scroll:nth-child(7) { transition-delay: 0.3s; }
+.service-card.animate-on-scroll:nth-child(8) { transition-delay: 0.4s; }
+
+.why-card.animate-on-scroll:nth-child(1) { transition-delay: 0s; }
+.why-card.animate-on-scroll:nth-child(2) { transition-delay: 0.1s; }
+.why-card.animate-on-scroll:nth-child(3) { transition-delay: 0.2s; }
+.why-card.animate-on-scroll:nth-child(4) { transition-delay: 0s; }
+.why-card.animate-on-scroll:nth-child(5) { transition-delay: 0.1s; }
+.why-card.animate-on-scroll:nth-child(6) { transition-delay: 0.2s; }
+
+.area-item.animate-on-scroll:nth-child(1) { transition-delay: 0s; }
+.area-item.animate-on-scroll:nth-child(2) { transition-delay: 0.05s; }
+.area-item.animate-on-scroll:nth-child(3) { transition-delay: 0.1s; }
+.area-item.animate-on-scroll:nth-child(4) { transition-delay: 0.15s; }
+.area-item.animate-on-scroll:nth-child(5) { transition-delay: 0.05s; }
+.area-item.animate-on-scroll:nth-child(6) { transition-delay: 0.1s; }
+.area-item.animate-on-scroll:nth-child(7) { transition-delay: 0.15s; }
+.area-item.animate-on-scroll:nth-child(8) { transition-delay: 0.2s; }
+
+.stat.animate-on-scroll:nth-child(1) { transition-delay: 0s; }
+.stat.animate-on-scroll:nth-child(2) { transition-delay: 0.1s; }
+.stat.animate-on-scroll:nth-child(3) { transition-delay: 0.2s; }
+.stat.animate-on-scroll:nth-child(4) { transition-delay: 0.3s; }
+
+.faq-item.animate-on-scroll:nth-child(1) { transition-delay: 0s; }
+.faq-item.animate-on-scroll:nth-child(2) { transition-delay: 0.05s; }
+.faq-item.animate-on-scroll:nth-child(3) { transition-delay: 0.1s; }
+.faq-item.animate-on-scroll:nth-child(4) { transition-delay: 0.15s; }
+.faq-item.animate-on-scroll:nth-child(5) { transition-delay: 0.2s; }
+.faq-item.animate-on-scroll:nth-child(6) { transition-delay: 0.25s; }
+.faq-item.animate-on-scroll:nth-child(7) { transition-delay: 0.3s; }
+.faq-item.animate-on-scroll:nth-child(8) { transition-delay: 0.35s; }
+
+/* --- Reduced Motion --- */
+@media (prefers-reduced-motion: reduce) {
+    .animate-on-scroll,
+    .hero-anim {
+        opacity: 1;
+        transform: none;
+        transition: none;
+        animation: none;
+    }
+
+    .carousel-track {
+        transition: none;
+    }
+
+    .faq-answer {
+        transition: none;
+    }
+
+    .expanded-services {
+        transition: none;
+    }
+}
