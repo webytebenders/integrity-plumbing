@@ -2327,6 +2327,57 @@ p {
 }
 
 /* ============================================
+   MEET / ABOUT PREVIEW SECTION (Homepage)
+   ============================================ */
+.about-section {
+    background: var(--color-bg);
+}
+
+.about-text {
+    text-align: center;
+}
+
+.about-text p {
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    color: var(--color-text-light);
+}
+
+.stats-bar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.stat {
+    text-align: center;
+    padding: var(--space-lg);
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.stat-number {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: var(--text-4xl);
+    font-weight: 800;
+    color: var(--color-secondary);
+    line-height: 1;
+    margin-bottom: var(--space-xs);
+}
+
+.stat-label {
+    font-size: var(--text-sm);
+    color: var(--color-text-light);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ============================================
    WHY CHOOSE US SECTION
    ============================================ */
 .why-us-section {

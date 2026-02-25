@@ -84,6 +84,9 @@
     .footer-cta-inner { flex-direction: row; justify-content: space-between; text-align: left; }
     .footer-grid { grid-template-columns: 1fr 1fr 1fr; }
     .footer-bottom-inner { flex-direction: row; justify-content: space-between; }
+
+    /* About Preview Stats */
+    .stats-bar { grid-template-columns: repeat(4, 1fr); gap: var(--space-lg); }
 }
 
 /* --- Desktop (1024px+) --- */
